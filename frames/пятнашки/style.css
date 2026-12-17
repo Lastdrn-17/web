@@ -1,0 +1,35 @@
+body 
+{
+    background: rgb(238, 238, 238);
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.field 
+{
+    width: 340px;
+    height: 340px;
+    margin: 30px auto;
+    padding: 10px;
+    background: rgb(58, 154, 138);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+}
+
+.cell 
+{
+    background: rgb(59, 195, 41);
+    font-size: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: 1px solid rgb(58, 154, 138);
+}
+
+.empty 
+{
+    background: rgb(251, 47, 47);
+    border: 1px solid rgb(58, 154, 138);
+}
